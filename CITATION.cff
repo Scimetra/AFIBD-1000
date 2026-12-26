@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the AFIBD-1000 dataset on Zenodo using this DOI."
+type: dataset
+title: "Scimetra African Synthetic IBD Dataset (AFIBD-1000)"
+authors:
+  - family-names: Maepa
+    given-names: Simon
+    affiliation: "Scimetra Research Labs"
+    orcid: "https://orcid.org/0009-0000-4519-5495"
+version: "1.0"
+doi: "10.5281/zenodo.25656007"
+url: "https://zenodo.org/records/25656007"
+date-released: 2026-12-26
+license: CC-BY-4.0
