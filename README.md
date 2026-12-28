@@ -1,6 +1,6 @@
-# AFIBD-1000
+# Scimetra African Synthetic IBD Dataset (AFIBD-1000)
 
-**Scimetra African Synthetic IBD Dataset** · Version 1.0 · [Zenodo](https://doi.org/10.5281/zenodo.25656007) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+Version 1.0 · [Scimetra dataset landing page](https://scimetra.co.za/insights/article/afibd-1000/) · [Zenodo](https://doi.org/10.5281/zenodo.25656007) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 AFIBD-1000 contains 1,000 fictional adult inflammatory bowel disease cases with 37 analytical fields and a synthetic identifier. The simulation draws on aggregate results from published studies in Egypt, Ethiopia, Morocco, Nigeria and South Africa. Each profile has 200 cases by design. The profiles describe simulation settings and cannot support comparisons of national disease burden.
 
